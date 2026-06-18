@@ -1,0 +1,68 @@
+# Directorios de entorno
+.env
+.env.*
+!.env.example
+
+# Directorios de vendor
+/vendor/
+/node_modules/
+
+# Archivos de caché
+/storage/*.key
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+/bootstrap/cache/*
+
+# Archivos de IDE
+.idea/
+.vscode/
+*.iml
+*.sublime-*
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+*.log
+*.lock
+
+# Archivos temporales
+*.tmp
+*.temp
+*.cache
+
+# Archivos de reportes
+coverage/
+*.coverage
+*.test
+
+# Archivos de composer
+composer.phar
+composer.lock
+
+# Archivos de npm
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Archivos específicos de proyectos
+**/public/hot
+**/public/storage
+**/storage/*.key
+**/.env
+**/.env.*
+!.env.example
+
+# Bases de datos SQLite
+*.sqlite
+*.sqlite3
+
+# Archivos de backup
+*.bak
+*.old
+*.orig
+
+# Archivos de pruebas
+*.test
+*.spec
